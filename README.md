@@ -1,26 +1,23 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F76D57&width=435&lines=Hi+there!+I'm+Luqmaan+Slarmie;Aspiring+Software+Engineer+%7C+Kung+Fu+Athlete)](https://git.io/typing-svg)
 
 <h1 align="center">Hi 👋, I'm Luqmaan Slarmie</h1>
-<h3 align="center">Software Engineering Student | Kung Fu Athlete</h3>
+<p align="center">Software engineering student · Developer at iOCO Tech · South African Kung Fu athlete</p>
 
-## 🌟 About Me  
-- 🎓 Software Engineering student passionate about **cloud computing**, **distributed systems**, **web development**, **Console applications** and **Network Infrastructure**.   
-- ✈️ I enjoy traveling and learning various cultures which allows me to learn about myself and adapt to different environments
-- 🥋 Captain of the South African Youth Kung Fu Team — led the team to become Southern Africa Youth Champions in 2025.  
-- 💡 I love solving problems, building things, and learning deeply.
+I'm studying for a Bachelor of Computing in Software Engineering at Belgium Campus iTversity. During my internship with iOCO Tech’s Data and Analytics AI team, I build software for the people who prepare tender submissions. I enjoy backend work, especially following a problem from what someone sees on screen down to the API or database query behind it.
 
-- ## 🧭 Career Interests
-- **Seeking:** Internship / graduate roles in **Backend** or **Cloud** (2026 intake).
-- **Focus areas:** Distributed systems, APIs, data & databases, and performance optimization.
-- **Value add:** Strong discipline and teamwork from national-level sport; fast and easily adapatable learner
+## 💻 What I’ve been building
 
+- **Tender review agents.** I built two AI agents for different parts of a bid review. One extracts legal clauses from a request for proposals. The other identifies the documents the bidder needs to submit.
+- **Tender management.** I helped build the registration form, integrated 14 backend routes, and tested the endpoints before rollout. One production fix I worked on restored daily tender emails for subscribers who had been left off the recipient list.
 
-## 🛠️ Tech Stack
-**Languages:** JavaScript, Java, Python, C#, C++.   
-**Frameworks & Tools:** React, Express, MongoDB, .NET, PostgreSQL, Git  
-**Special Interests:** Software Development, Cloud Computing ☁️, Machine Learning 🤖, Databases 🗄️, Robotics 🤖  
+## 📚 AI training
 
-##
+- **IBM watsonx Orchestrate** — [Sales Foundation](https://www.credly.com/badges/95907931-7ba9-482a-901d-a7166f465de4) and [Technical Sales Intermediate](https://www.credly.com/badges/24299fda-249b-4375-949a-c2e0d77d866b).
+- **AWS Partner training badges** — Generative AI Technical and Agentic AI Essentials.
+
+## 🛠️ Tech stack
+
+I build web apps with React, Node.js and Express, and work with PostgreSQL and MongoDB. My other projects use C# and .NET, Java, Python and C++. I'm especially interested in cloud computing, distributed systems and how APIs behave under load.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="50" height="50"/>
@@ -36,7 +33,9 @@
 </p>
 
 
-## 📂 Featured Projects
+
+
+## 📂 Featured projects
 - 🔗 [Student Wellness Management System (Java + PostgreSQL)](https://github.com/gabby-web21/PRG381_Project.git)  
 - 🔗 [E-commerce Backend (Express + MongoDB)](https://github.com/Loki-is-dying/DBD381Project.git)  
 - 🔗 [Linear & Integer Programming Solver (.NET + C#)](https://github.com/AdrianGriesel/LPR381ProjectGS2.git)
@@ -52,11 +51,10 @@
   <img src="./profile/top-langs.svg" alt="Luqmaan's Top Languages" height="130"/>
 </p>
 
-##  🏆 Highlights
-- 🥇 Represented South Africa at the **2019 Hong Kong International Wushu Kung Fu Championships**.  
-- 🏅 Youth Kung Fu Captain, 2025 Southern Africa Champions.  
-- 💻 Built multiple academic and personal projects in **web dev, AI, and optimization**.
+## 🥋 Outside the code
 
-  ## 📫 Connect With Me
-- 💼 LinkedIn: [LinkedIn](https://www.linkedin.com/in/luqmaan-slarmie-57341a28a)   
-- ✉️ Email: luqmaanslarmie22@gmail.com
+I compete for South Africa in Kung Fu. In 2019, I was part of the squad that won gold in the synchronised group event in Hong Kong. In March 2026, I returned to Hong Kong and won three gold and two silver medals. I captained our youth team in 2025 and co-captained the Chin Woo team in April 2026 when we won our third consecutive African championship title.
+
+## 📫 Connect with me
+
+[Find me on LinkedIn](https://www.linkedin.com/in/luqmaan-slarmie-57341a28a)
